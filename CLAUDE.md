@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-GitHub Issues in `benzstuuuuu/screen-lyrics`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+GitHub Issues in `benzstuuuuu/lyrelight`, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
