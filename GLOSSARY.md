@@ -15,3 +15,15 @@ _Avoid_: glow theme, edge effect
 **Scene preset**:
 A named pairing of one lyric style and one glow style that the user can pick in one step.
 _Avoid_: scene, combo, theme
+
+**Lyrics provider**:
+A source the app asks for the lyrics of the playing track. LRCLIB is on by default; Spotify and Apple Music are opt-in and need the user to sign in.
+_Avoid_: lyrics source, backend
+
+**Needs sign-in**:
+The state of a lyrics provider whose saved sign-in no longer works, so the user must sign in again before it is used.
+_Avoid_: expired, logged out
+
+**Unavailable**:
+The state of a lyrics provider that cannot answer for now for a reason other than sign-in; the app retries it on its own.
+_Avoid_: down, broken
